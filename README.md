@@ -23,6 +23,18 @@ Open the local URL printed by Vite.
 
 The form uses EmailJS's browser SDK with the public key. Vite exposes `VITE_*` values in client-side code; never put a private key or Gmail password in this file. Success is shown only when EmailJS accepts the send request.
 
+## GitHub Pages deployment
+
+The `Deploy portfolio to GitHub Pages` workflow builds and deploys the site when changes are pushed to `main`, or when started manually from the Actions tab. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
+To keep local `.env` values out of the repository while enabling the contact form on the deployed site, add these repository Actions secrets under **Settings → Secrets and variables → Actions**:
+
+- `VITE_EMAILJS_SERVICE_ID`
+- `VITE_EMAILJS_TEMPLATE_ID`
+- `VITE_EMAILJS_PUBLIC_KEY`
+
+The workflow passes these values only to the build step. Vite embeds `VITE_*` values in client-side JavaScript, so only use EmailJS's browser public key here; never use a private key or Gmail password.
+
 ## Production build
 
 ```powershell

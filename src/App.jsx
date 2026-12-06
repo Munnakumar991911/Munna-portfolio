@@ -1,5 +1,11 @@
 import React, { useEffect, useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
+import churnThumbnail from "../assets/images/churn-thumbnail.svg";
+import fakeNewsThumbnail from "../assets/images/fake-news-thumbnail.svg";
+import housePriceThumbnail from "../assets/images/house-price-thumbnail.svg";
+import profileImage from "../assets/images/profile.jpg";
+import salesAnalyticsThumbnail from "../assets/images/sales-analytics-thumbnail.svg";
+import resumeFile from "../resume/Resume.pdf";
 import "./App.css";
 
 const navigation = [
@@ -35,7 +41,7 @@ const projects = [
     number: "01",
     title: "Customer Churn Prediction",
     category: "MACHINE LEARNING",
-    image: "/assets/images/churn-thumbnail.svg",
+    image: churnThumbnail,
     alt: "Illustrated preview for the customer churn prediction project",
     description:
       "A classification project exploring customer signals and the problem of predicting service churn.",
@@ -46,7 +52,7 @@ const projects = [
     number: "02",
     title: "Sales Data Analysis",
     category: "DATA ANALYTICS",
-    image: "/assets/images/sales-analytics-thumbnail.svg",
+    image: salesAnalyticsThumbnail,
     alt: "Illustrated preview for the sales data analysis project",
     description:
       "An exploration of sales performance, revenue trends, and product-level results through analysis and visualization.",
@@ -57,7 +63,7 @@ const projects = [
     number: "03",
     title: "House Price Prediction",
     category: "PREDICTIVE MODELLING",
-    image: "/assets/images/house-price-thumbnail.svg",
+    image: housePriceThumbnail,
     alt: "Illustrated preview for the house price prediction project",
     description:
       "A machine-learning project using California housing data to explore house-price prediction.",
@@ -68,7 +74,7 @@ const projects = [
     number: "04",
     title: "Fake News Detection",
     category: "NATURAL LANGUAGE PROCESSING",
-    image: "/assets/images/fake-news-thumbnail.svg",
+    image: fakeNewsThumbnail,
     alt: "Illustrated preview for the fake news detection project",
     description:
       "An NLP classification project exploring text features to categorize news content.",
@@ -458,7 +464,7 @@ function App() {
               </a>
               <a
                 className="button button-secondary"
-                href="/resume/Resume.pdf"
+                href={resumeFile}
                 download="Munna-Kumar-Resume.pdf"
               >
                 Download resume <ArrowIcon diagonal />
@@ -486,7 +492,7 @@ function App() {
             <div className="portrait-orbit orbit-two" />
             <div className="portrait-frame">
               <img
-                src="/assets/images/profile.jpg"
+                src={profileImage}
                 alt="Portrait of Munna Kumar"
                 fetchpriority="high"
               />
