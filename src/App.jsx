@@ -445,7 +445,7 @@ function App() {
               DATA SCIENCE · CLASS OF 2027
             </p>
             <h1>
-              Munna
+              <span>Munna</span>
               <br />
               <span>Kumar</span>
             </h1>

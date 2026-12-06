@@ -236,17 +236,19 @@
 }
 
 .hero h1 {
-  margin: 0 0 15px -5px;
-  font-size: clamp(76px, 10.2vw, 138px);
+  margin: 0 0 18px;
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: clamp(58px, 7vw, 84px);
   font-weight: 600;
-  letter-spacing: -0.105em;
-  line-height: 0.83;
+  letter-spacing: -0.065em;
+  line-height: 1;
 }
 
 .hero h1 span {
   color: transparent;
-  background: linear-gradient(110deg, var(--text) 5%, #7c9fc9 68%, #9585d6);
+  background: linear-gradient(110deg, var(--blue-bright) 0%, #a4a9ff 58%, var(--purple) 100%);
   background-clip: text;
+  filter: drop-shadow(0 5px 18px rgba(126, 145, 255, 0.14));
   -webkit-background-clip: text;
 }
 
@@ -1418,7 +1420,7 @@
   }
 
   .hero h1 {
-    font-size: clamp(76px, 17vw, 112px);
+    font-size: clamp(48px, 12.5vw, 72px);
   }
 
   .hero-intro {
