@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Customer churn analytics illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#081226"/>
+      <stop offset="1" stop-color="#171b3b"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1">
+      <stop stop-color="#00d9ff"/>
+      <stop offset="1" stop-color="#796bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity=".08">
+    <path d="M70 100H730M70 180H730M70 260H730M70 340H730M70 420H730"/>
+    <path d="M150 70V430M270 70V430M390 70V430M510 70V430M630 70V430"/>
+  </g>
+  <rect x="70" y="58" width="270" height="48" rx="12" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="96" cy="82" r="7" fill="#00d9ff"/>
+  <text x="116" y="89" fill="#dbe8ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">CUSTOMER RETENTION</text>
+  <path d="M100 365 195 320 290 338 385 230 480 258 575 170 690 128" fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#071126" stroke="#00d9ff" stroke-width="5">
+    <circle cx="195" cy="320" r="9"/><circle cx="385" cy="230" r="9"/><circle cx="575" cy="170" r="9"/><circle cx="690" cy="128" r="9"/>
+  </g>
+  <rect x="520" y="55" width="205" height="90" rx="16" fill="#0c1930" stroke="#00d9ff" stroke-opacity=".4"/>
+  <text x="545" y="91" fill="#91a2bc" font-family="Arial,sans-serif" font-size="15">CHURN RISK</text>
+  <text x="545" y="124" fill="#ffffff" font-family="Arial,sans-serif" font-size="28" font-weight="700">↓ 18.4%</text>
+</svg>

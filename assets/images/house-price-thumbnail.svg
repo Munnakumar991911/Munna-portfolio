@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">House price prediction illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#081226"/>
+      <stop offset="1" stop-color="#171b3b"/>
+    </linearGradient>
+    <linearGradient id="house" x2="1" y2="1">
+      <stop stop-color="#00d9ff"/>
+      <stop offset="1" stop-color="#665bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity=".08">
+    <path d="M62 105H738M62 185H738M62 265H738M62 345H738M62 425H738"/>
+    <path d="M142 62V440M262 62V440M382 62V440M502 62V440M622 62V440"/>
+  </g>
+  <rect x="60" y="58" width="680" height="382" rx="20" fill="#0c1428" fill-opacity=".72" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="m125 240 124-108 124 108v143H125z" fill="#121d39" stroke="url(#house)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M205 383v-95h88v95M166 245h50v46h-50zM282 245h50v46h-50z" fill="#172b4c" stroke="#00d9ff" stroke-opacity=".75" stroke-width="5"/>
+  <path d="M478 336 533 288 581 303 641 221 690 188" fill="none" stroke="#00d9ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0c1428" stroke="#9e8dff" stroke-width="5"><circle cx="533" cy="288" r="8"/><circle cx="641" cy="221" r="8"/><circle cx="690" cy="188" r="8"/></g>
+  <rect x="450" y="82" width="240" height="83" rx="14" fill="#141d37" stroke="#796bff" stroke-opacity=".45"/>
+  <text x="474" y="115" fill="#91a2bc" font-family="Arial,sans-serif" font-size="15">ESTIMATED VALUE</text>
+  <text x="474" y="148" fill="#ffffff" font-family="Arial,sans-serif" font-size="27" font-weight="700">$624,800</text>
+</svg>

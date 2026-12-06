@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Sales data analytics dashboard illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#081226"/>
+      <stop offset="1" stop-color="#171b3b"/>
+    </linearGradient>
+    <linearGradient id="bar" y2="1">
+      <stop stop-color="#00d9ff"/>
+      <stop offset="1" stop-color="#6258e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="48" y="40" width="704" height="420" rx="20" fill="#0c1428" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="82" y="88" fill="#eaf3ff" font-family="Arial,sans-serif" font-size="22" font-weight="700">SALES OVERVIEW</text>
+  <text x="82" y="119" fill="#8292ad" font-family="Arial,sans-serif" font-size="14">Revenue performance · Year to date</text>
+  <rect x="535" y="66" width="178" height="80" rx="14" fill="#141d37"/>
+  <text x="555" y="96" fill="#91a2bc" font-family="Arial,sans-serif" font-size="14">TOTAL REVENUE</text>
+  <text x="555" y="128" fill="#ffffff" font-family="Arial,sans-serif" font-size="26" font-weight="700">$284.6K</text>
+  <g stroke="#ffffff" stroke-opacity=".1">
+    <path d="M86 190H710M86 255H710M86 320H710M86 385H710"/>
+  </g>
+  <g fill="url(#bar)">
+    <rect x="115" y="300" width="48" height="85" rx="7"/><rect x="205" y="265" width="48" height="120" rx="7"/>
+    <rect x="295" y="285" width="48" height="100" rx="7"/><rect x="385" y="220" width="48" height="165" rx="7"/>
+    <rect x="475" y="235" width="48" height="150" rx="7"/><rect x="565" y="185" width="48" height="200" rx="7"/>
+    <rect x="655" y="205" width="40" height="180" rx="7"/>
+  </g>
+  <path d="M139 280 229 242 319 257 409 199 499 208 589 160 675 172" fill="none" stroke="#f4b96c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f4b96c"><circle cx="139" cy="280" r="5"/><circle cx="319" cy="257" r="5"/><circle cx="499" cy="208" r="5"/><circle cx="675" cy="172" r="5"/></g>
+</svg>
